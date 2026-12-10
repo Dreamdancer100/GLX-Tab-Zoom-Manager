@@ -164,6 +164,56 @@ The separate storage is especially handy for complex web interfaces where differ
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of version **0.3.8** (2026-12-09).
+
+### 🔎 Zoom per web address
+
+- 🌐 Remembers its own zoom level for every **full web address**, including the `#` part. For example, different ioBroker views get different zoom levels.
+- ⌨️ Change the zoom as usual with **Ctrl + Plus/Minus**, or in the toolbar window with **− / +** in 10 % steps from **10 % to 500 %**, plus "100 % ↺".
+- ⚡ **New pages** are saved automatically in the folder "General".
+- 💬 For a page that is already saved, a **card at the top right of the page** asks about the new value, with three buttons:
+
+| Button | What happens |
+|---|---|
+| **Save** | The new zoom value is stored |
+| **Later** | Nothing is saved now, you can do it later via the icon |
+| **Never ask** | This address is left alone: nothing saved, nothing restored, no questions |
+
+- 📂 In the card you can put the page into a folder right away or create a new folder.
+- 📐 The toolbar window and the card always stay at **original size**, no matter how far the page is zoomed.
+- 🪟 On pages where Firefox does not allow add-ons (e.g. `about:` pages), the notice appears as a small separate window.
+
+### 📂 Folders and history
+
+- 📁 **General** is the automatic history, plus as many **own folders** as you like. Own folders are protected from clean-up.
+- 🔢 The folder drop-down shows the number of pages per folder.
+- 🔍 **Search** by page name or address, filter by folder.
+- 🕒 Every entry shows the **date and time** it was last saved.
+- ✏️ Per page: change zoom, move, edit address, delete.
+- 🧹 **Clean-up** after **1, 2, 3 or 4 weeks**, only in the General folder.
+- 🗑️ "Delete all entries" (second click confirms), delete a folder with its content. General cannot be deleted.
+- ↩️ Deleted pages are reset to 100 % in open tabs.
+- 🔕 **"Without prompt"** section: all excluded addresses with date, "Ask again" undoes it, also right in the toolbar window.
+
+### ⚙️ Settings
+
+| Setting | Choice |
+|---|---|
+| Theme | **Light**, **Dark**, **GLX Neon** (default) |
+| Language | **German**, **English** or automatic by browser language |
+| Backup | Export and import pages, folders and settings as a **JSON file** |
+
+- 🧭 Settings and help are linked at the top and bottom of the toolbar window.
+- 🔓 If access to websites is missing, the window shows an "Allow access" button.
+- 📦 Data from version 0.2.1 is moved into "General" automatically on first start.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Firefox

@@ -180,6 +180,56 @@ Besonders praktisch ist die getrennte Speicherung für komplexe Weboberflächen,
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: Version **0.3.8** vom 09.12.2026.
+
+### 🔎 Zoom je Webadresse
+
+- 🌐 Merkt sich eine eigene Zoom-Stufe für jede **vollständige Webadresse**, auch mit `#`-Anhang. So bekommen z. B. verschiedene ioBroker-Ansichten unterschiedliche Zoom-Stufen.
+- ⌨️ Zoom ändern wie gewohnt mit **Strg + Plus/Minus** oder im Symbolleisten-Fenster mit **− / +** in 10-%-Schritten von **10 % bis 500 %**, dazu „100 % ↺“.
+- ⚡ **Neue Seiten** werden automatisch im Ordner „Allgemein“ gespeichert.
+- 💬 Bei einer schon gespeicherten Seite fragt eine **Karte oben rechts in der Seite** nach dem neuen Wert, mit drei Knöpfen:
+
+| Knopf | Was passiert |
+|---|---|
+| **Speichern** | Der neue Zoom-Wert wird übernommen |
+| **Später** | Jetzt nichts speichern, geht später über das Symbol |
+| **Nie fragen** | Diese Adresse bleibt in Ruhe: nichts speichern, nichts wiederherstellen, nicht fragen |
+
+- 📂 In der Karte kannst du die Seite gleich in einen Ordner legen oder einen neuen Ordner anlegen.
+- 📐 Symbolleisten-Fenster und Karte bleiben immer in **Originalgröße**, egal wie stark die Seite gezoomt ist.
+- 🪟 Auf Seiten, in die Firefox kein Add-on lässt (z. B. `about:`-Seiten), erscheint der Hinweis als kleines eigenes Fenster.
+
+### 📂 Ordner und Verlauf
+
+- 📁 **Allgemein** ist der automatische Verlauf, dazu beliebig viele **eigene Ordner**. Eigene Ordner sind vor der Bereinigung geschützt.
+- 🔢 Die Ordnerauswahl zeigt die Anzahl der Seiten je Ordner.
+- 🔍 **Suche** nach Seitenname oder Adresse, Filter nach Ordner.
+- 🕒 Jeder Eintrag zeigt **Datum und Uhrzeit** der letzten Speicherung.
+- ✏️ Je Seite: Zoom ändern, verschieben, Adresse bearbeiten, löschen.
+- 🧹 **Bereinigung** nach **1, 2, 3 oder 4 Wochen**, nur im Ordner Allgemein.
+- 🗑️ „Alle Einträge löschen“ (zweiter Klick bestätigt), Ordner samt Inhalt löschen. Allgemein lässt sich nicht löschen.
+- ↩️ Gelöschte Seiten werden in offenen Tabs auf 100 % zurückgesetzt.
+- 🔕 Bereich **„Ohne Nachfrage“**: alle ausgenommenen Adressen mit Datum, „Wieder nachfragen“ macht es rückgängig, auch direkt im Symbolleisten-Fenster.
+
+### ⚙️ Einstellungen
+
+| Einstellung | Auswahl |
+|---|---|
+| Design | **Hell**, **Dunkel**, **GLX Neon** (Standard) |
+| Sprache | **Deutsch**, **Englisch** oder automatisch nach Browsersprache |
+| Sichern | Seiten, Ordner und Einstellungen als **JSON-Datei** exportieren und importieren |
+
+- 🧭 Einstellungen und Hilfe sind oben und unten im Symbolleisten-Fenster verlinkt.
+- 🔓 Fehlt der Zugriff auf Webseiten, zeigt das Fenster den Knopf „Zugriff erlauben“.
+- 📦 Daten aus Version 0.2.1 werden beim ersten Start automatisch in „Allgemein“ übernommen.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Firefox

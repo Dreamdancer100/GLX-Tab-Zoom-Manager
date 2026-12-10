@@ -220,9 +220,9 @@ As of version **0.3.8** (2026-12-09).
 
 ---
 
-## 🧪 Trial & License
+## 🆓 Free
 
-Free of charge.
+Free of charge, no trial period and no licence to buy.
 
 ---
 

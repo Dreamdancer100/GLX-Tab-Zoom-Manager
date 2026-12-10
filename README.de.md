@@ -236,9 +236,9 @@ Stand: Version **0.3.8** vom 09.12.2026.
 
 ---
 
-## 🧪 Testzeitraum & Lizenz
+## 🆓 Kostenlos
 
-Kostenlos.
+Kostenlos, ohne Testzeitraum und ohne Lizenzkauf.
 
 ---
 

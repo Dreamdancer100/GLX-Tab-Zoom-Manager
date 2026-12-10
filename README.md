@@ -183,6 +183,21 @@ For support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Tab Zoom Manager belongs to these GLX program groups:
+
+**Firefox add-ons** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-firefox&type=repositories)
+- [GLX Passwords](https://github.com/Dreamdancer100/GLX-Passwords) – Firefox password assistant for Nextcloud Passwords
+- [GLX Retrieve](https://github.com/Dreamdancer100/GLX-Retrieve) – Firefox add-on to restore closed tabs
+- [GLX Senden An](https://github.com/Dreamdancer100/GLX-Senden-An) – Firefox add-on that sends images to your Nextcloud
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. All rights reserved.  
